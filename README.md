@@ -3,7 +3,7 @@
 ---
 
 Projects to teach myself python and its applicability for project development.
-Categorized by different
+Categorized by Project Type
 
 #### Video Games:
 - [Pong](https://github.com/Beep2049/Python/tree/main/Pong)
